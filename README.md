@@ -1,12 +1,8 @@
 https://github.com/musoxonmaxmudov37-wq/shipfast-week2
 
-# Week 2 — Python for Data Engineering · ShipFast Logistics
-
-**Deadline: Sunday 20 December 2026, 23:59 (Tashkent time).** Submit on Datacademy.uz.
-
 ## The story
 
-**ShipFast** is a delivery aggregator in Uzbekistan and Kazakhstan. It doesn't own trucks: five
+|ShipFast| is a delivery aggregator in Uzbekistan and Kazakhstan. It doesn't own trucks: five
 partner carriers move the parcels, and ShipFast collects their data. Every morning the operations
 team asks the same questions:
 - Which carrier delivers on time?
@@ -99,7 +95,7 @@ are in TASKS.md).
 
 ## How to submit
 
-1. **ZIP your project folder** (the one with `shipfast/`) and upload it to Datacademy.uz. Don't
+1. |ZIP| your project folder** (the one with `shipfast/`) and upload it to Datacademy.uz. Don't
    include `data/`, `.venv/` or `out/`.
 2. Push the same code to a **public GitHub repository** with at least 5 meaningful commits, and put
    the link at the top of your `README.md`. The mentor reviews the history: commit as you go,
